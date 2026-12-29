@@ -131,7 +131,7 @@
         "vsce-package": "vsce package"
     },
     "dependencies": {
-        "@fontsource-variable/red-hat-display": "^5.3.1",
+        "@fontsource-variable/red-hat-display": "^6.0.0",
         "@fontsource-variable/red-hat-text": "^6.0.0",
         "elkjs": "^0.12.2",
         "react-icons": "^5.7.0",
